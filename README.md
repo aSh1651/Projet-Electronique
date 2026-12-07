@@ -62,14 +62,17 @@ The system is able to:
 
 ### Pinout & Main Connections
 
-| STM32 Pin | Peripheral | Connected Component | Function |
+| STM32L476RG Pin | Peripheral | Connected Component | Function |
 |---|---|---|---|
-| `PC11` / `PB11` | `USART3_RX` | Radiolink Receiver (via inverter) | SBUS data input (100 kbps, 8E2) |
+| `PC11` | `USART3_RX` | Radiolink Receiver (via inverter) | SBUS data input (100 kbps, 8E2) |
 | `PA8` | `TIM1_CH1` | Right Wheel Driver (Speed) | PWM speed reference |
 | `PA9` | `TIM1_CH2` | Left Wheel Driver (Speed) | PWM speed reference |
 | `PA10` | `GPIO_Output` | Right Wheel Driver (Dir) | Right wheel direction (`1` = Reverse, `0` = Forward) |
 | `PA11` | `GPIO_Output` | Left Wheel Driver (Dir) | Left wheel direction (`1` = Forward, `0` = Reverse) |
-| `PA2` / `PA3` | `USART2` | ST-Link USB Virtual COM | Debug & serial diagnostics (115,200 bps) |
+| `PA2` / `PA3` | `USART2` (`TX`/`RX`) | ST-Link USB Virtual COM | Debug & serial diagnostics (115,200 bps) |
+| `PA5` | `GPIO_Output` | On-board Green LED (`LD2`) | Status / heartbeat indicator |
+| `PC13` | `GPIO_EXTI13` | On-board Blue PushButton (`B1`) | User input / mode trigger |
+| `PA13` / `PA14` / `PB3` | `SWDIO` / `SWCLK` / `SWO` | ST-Link Debugger | Programming & hardware trace |
 | `GND` | Ground | Common Ground | Shared ground reference across MCU, receiver & drivers |
 <p align="center">
   <img src="PIC/conf-pins.PNG" alt="Pins configuration" width="700">
