@@ -72,7 +72,7 @@ The system is able to:
 | `PA2` / `PA3` | `USART2` | ST-Link USB Virtual COM | Debug & serial diagnostics (115,200 bps) |
 | `GND` | Ground | Common Ground | Shared ground reference across MCU, receiver & drivers |
 <p align="center">
-  <img src="PIC/conf_pins.png" alt="Pins configuration" width="700">
+  <img src="PIC/conf-pins.PNG" alt="Pins configuration" width="700">
 </p>
 > **Warning:** SBUS uses inverted UART logic (3.3V). Make sure a hardware signal inverter is placed between the Radiolink receiver and `USART3_RX` (unless hardware RX inversion is enabled), and verify that all grounds are connected before powering the 36V motor stage.
 
