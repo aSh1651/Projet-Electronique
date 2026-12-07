@@ -1,7 +1,7 @@
 # OverTrailer — Remote-Controlled Motorized Cart (STM32 & SBUS)
 
 <p align="center">
-  <img src="images/project-preview.jpg" alt="OverTrailer Project Preview" width="700">
+  <img src="PIC/OVERTRAILER_initial" alt="OverTrailer Project Preview" width="700">
 </p>
 
 An embedded electronics and firmware project enabling wireless remote control of a motorized cart ("OverTrailer") driven by hoverboard hub motors, using an STM32L4 microcontroller and a Radiolink SBUS receiver.
@@ -71,7 +71,9 @@ The system is able to:
 | `PA11` | `GPIO_Output` | Left Wheel Driver (Dir) | Left wheel direction (`1` = Forward, `0` = Reverse) |
 | `PA2` / `PA3` | `USART2` | ST-Link USB Virtual COM | Debug & serial diagnostics (115,200 bps) |
 | `GND` | Ground | Common Ground | Shared ground reference across MCU, receiver & drivers |
-
+<p align="center">
+  <img src="PIC/conf_pins.png" alt="Pins configuration" width="700">
+</p>
 > **Warning:** SBUS uses inverted UART logic (3.3V). Make sure a hardware signal inverter is placed between the Radiolink receiver and `USART3_RX` (unless hardware RX inversion is enabled), and verify that all grounds are connected before powering the 36V motor stage.
 
 ---
@@ -79,10 +81,12 @@ The system is able to:
 ## Circuit Diagram
 
 <p align="center">
-  <img src="hardware/schematic/circuit-diagram.png" alt="Circuit Diagram" width="700">
+  <img src="PIC/circuit-diagram.png" alt="Circuit Diagram" width="700">
 </p>
 
-The complete KiCad schematics, PCB files, and component datasheets are stored in the `hardware/` directory.
+<p align="center">
+  <img src="PIC/pcb_pic_before_welding.png" alt="PCB before welding the other components(resistor and male connectors" width="700">
+</p>
 
 ---
 
